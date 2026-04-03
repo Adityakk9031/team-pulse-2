@@ -1,5 +1,9 @@
 # TeamPulse — Frontend Intern Assignment
 
+## 🔗 Submission Links
+- **GitHub Repository**: [https://github.com/Adityakk9031/team-pulse-2]
+- **Live Deployment**: [https://team-pulse-2-five.vercel.app/]
+
 ## ✅ Submission Complete
 
 Thank you for reviewing my assignment! I have successfully identified and fixed all core application bugs and delivered a fully functional Search Comments feature built from scratch securely and correctly inside the provided constraints.
